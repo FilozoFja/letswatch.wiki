@@ -1,3 +1,3 @@
 ### Letswatch
-![Zrzut ekranu aplikacji](images/1.png)
+![Zrzut ekranu aplikacji](https://github.com/FilozoFja/letswatch/blob/main/images/1.png)
 
